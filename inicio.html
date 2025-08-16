@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homebanking - Inicio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <div class="inicio">
+        <header>
+            <h2>Bienvenido, <span id="usuarioNombre"></span></h2>
+            <button id="logoutBtn" class="logout">Cerrar sesión</button>
+        </header>
+
+        <div class="saldo-card">
+            <h3>Saldo disponible</h3>
+            <p class="saldo-valor" id="saldo">0</p>
+        </div>
+
+        <section class="opciones">
+            <button id="btn-ver-saldo">🔍 Ver Saldo</button>
+            <button id="btn-transferir">🔁 Transferir</button>
+            <button id="btn-extraer">➖ Extraer</button>
+            <button id="btn-ver-tarjetas">💳 Ver Tarjetas</button>
+            <button id="btn-abrir-usd">🏦 Abrir cuenta USD</button>
+            <button id="btn-comprar-usd">💵 Comprar USD</button>
+            <button id="btn-ver-usd">💲 Ver cuenta USD</button>
+            <button id="btn-ingresar-dinero">💰 Ingresar dinero</button>
+        </section>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
